@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1
+        {
+            font-family: Helvetica;
+        }
+
+        .name
+        {
+            color: firebrick;
+            font-weight: bolder;
+        }
+
+        .age
+        {
+            color: navy;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        let name;
+        let byear;
+
+        name = window.prompt("Please input your name:");
+        byear = parseInt(window.prompt("Please input your birth year:"));
+        let now = new Date();
+        let age = now.getFullYear() - byear;
+
+        document.writeln("<h1>Hello <span class = 'name'>" + name + "</span>!</h1>");
+        console.log("Hello,", name, "!");
+
+        if(age <= 0 || isNaN(age))
+        {
+            document.writeln("<h1>Your age is a mystery!</h1>");
+            console.log("Your input is incorrect!")
+            window.alert("Your input is incorrect!")
+        }
+        else if(age == 1)
+        {
+            document.writeln("<h1>You are <span class = 'age'>one</span> year old!</h1>");
+            console.log("You are one year old!");
+        }
+        else
+        {
+            document.writeln("<h1>You are <span class = 'age'>" + age + "</span> years old!</h1>");
+            console.log("You are", age, "years old!");
+        }
+
+        
+    </script>
+</body>
+</html>
